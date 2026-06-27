@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Species | AvesDiscover</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2=family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo"><span class="logo-icon">🦜</span> AvesDiscover</div>
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="explore.html" class="active">Explore Species</a>
+            <a href="hotspots.html">Hotspots</a>
+            <a href="conservation.html">Conservation</a>
+            <a href="community.html">Community</a>
+            <a href="journal.html">Journal</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">Global Species Database</h2>
+        <p style="margin-bottom: 2rem; color: #475569;">Filter through hundreds of registered avian families documented by global researchers.</p>
+        
+        <div style="display: flex; gap: 1rem; margin-bottom: 3rem; flex-wrap: wrap;">
+            <input type="text" placeholder="Search by common name or scientific name..." style="flex: 2; padding: 0.8rem; border-radius: 8px; border: 1px solid #cbd5e1; min-width: 250px;">
+            <select style="flex: 1; padding: 0.8rem; border-radius: 8px; border: 1px solid #cbd5e1;">
+                <option>All Continents</option>
+                <option>North America</option>
+                <option>South America</option>
+                <option>Africa</option>
+                <option>Eurasia</option>
+                <option>Australia</option>
+            </select>
+        </div>
+
+        <div class="grid-3">
+            <div class="card card-blue" style="padding: 0; overflow: hidden; background: var(--white); border: 1px solid #e2e8f0;">
+                <img src="https://images.unsplash.com/photo-1606567595334-d39972c85dbe?auto=format&fit=crop&w=500&q=80" alt="Toucan" style="width: 100%; height: 220px; object-fit: cover;">
+                <div style="padding: 1.5rem;">
+                    <span style="color: var(--primary); font-weight: 600; font-size: 0.8rem; text-transform: uppercase;">Ramphastidae</span>
+                    <h3 style="margin: 0.5rem 0;">Keel-Billed Toucan</h3>
+                    <p>Famous for its oversized, remarkably colorful bill used to forage fruits across Latin American rainforests.</p>
+                </div>
+            </div>
+
+            <div class="card card-yellow" style="padding: 0; overflow: hidden; background: var(--white); border: 1px solid #e2e8f0;">
+                <img src="https://images.unsplash.com/photo-1574063413132-355db98543b0?auto=format&fit=crop&w=500&q=80" alt="Kingfisher" style="width: 100%; height: 220px; object-fit: cover;">
+                <div style="padding: 1.5rem;">
+                    <span style="color: var(--accent); font-weight: 600; font-size: 0.8rem; text-transform: uppercase;">Alcedinidae</span>
+                    <h3 style="margin: 0.5rem 0;">Common Kingfisher</h3>
+                    <p>A master diver featuring electric blue plumage, adapting easily across wetland zones in Eurasia.</p>
+                </div>
+            </div>
+
+            <div class="card card-green" style="padding: 0; overflow: hidden; background: var(--white); border: 1px solid #e2e8f0;">
+                <img src="https://images.unsplash.com/photo-1591567123176-001ff43c308e?auto=format&fit=crop&w=500&q=80" alt="Painted Bunting" style="width: 100%; height: 220px; object-fit: cover;">
+                <div style="padding: 1.5rem;">
+                    <span style="color: #15803d; font-weight: 600; font-size: 0.8rem; text-transform: uppercase;">Cardinalidae</span>
+                    <h3 style="margin: 0.5rem 0;">Painted Bunting</h3>
+                    <p>Often described as a living rainbow, this North American seed-eater loves dense brush ecosystems.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 AvesDiscover Portal. Built for bird enthusiasts worldwide.</p>
+    </footer>
+
+</body>
+</html>
